@@ -1,0 +1,7 @@
+{
+  "samples": [
+    {"input_type":"naics","text":"722511"},
+    {"input_type":"description","text":"Small restaurant serving American food with takeaway and delivery"},
+    {"input_type":"class","text":"Full-service restaurant - Class code 123"}
+  ]
+}
