@@ -1,0 +1,14 @@
+version: '3.8'
+services:
+  api:
+    build:
+      context: .
+      dockerfile: appetite-triage_api_Dockerfile
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data:/app/data
+      - ./:/app:ro
+    restart: unless-stopped
+
+# Ollama / LLM is optional and not included in this compose file. See deployment docs to install Ollama on Windows and run a local model.
